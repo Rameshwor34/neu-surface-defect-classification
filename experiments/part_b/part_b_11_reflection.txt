@@ -1,0 +1,42 @@
+PART B.11 — REFLECTION
+======================================================================
+
+Question:
+If you could only apply one technique from this part to a new
+manufacturing dataset, which would you choose and why?
+
+
+Answer:
+
+I would choose DATA AUGMENTATION.
+
+Manufacturing images can contain defects at different positions,
+orientations, and under different lighting conditions. Data augmentation
+helps the model learn from these variations by creating modified versions
+of the training images.
+
+The techniques used in this project include:
+
+- RandomHorizontalFlip
+- RandomRotation(15)
+- RandomCrop(180)
+
+These transformations make the model less dependent on the exact position
+and orientation of a defect in the image. As a result, the model is more
+likely to generalize to new images captured under different production
+conditions.
+
+I would choose data augmentation over Batch Normalization or Dropout
+because augmentation directly addresses the main problem described in
+this part: the difference between clean training images and messy
+real-world production images.
+
+Batch Normalization mainly improves the stability and efficiency of
+training, while Dropout mainly reduces overfitting. Data augmentation,
+however, increases the variety of training examples and helps the model
+become more robust to changes in position, orientation, and appearance.
+
+Therefore, if only one technique could be selected for a new
+manufacturing dataset, data augmentation would be my first choice because
+it provides better robustness to real-world variations in the production
+environment.

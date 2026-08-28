@@ -1,0 +1,19 @@
+PART C.15 — BAYESIAN OPTIMIZATION WITH OPTUNA
+============================================================
+
+OPTUNA TRIAL RESULTS
+------------------------------------------------------------
+Trial 1: LR=0.000145, Batch Size=8, Best Val Accuracy=91.94%
+Trial 2: LR=0.044328, Batch Size=64, Best Val Accuracy=18.33%
+Trial 3: LR=0.049174, Batch Size=16, Best Val Accuracy=16.67%
+Trial 4: LR=0.002701, Batch Size=64, Best Val Accuracy=70.83%
+Trial 5: LR=0.002851, Batch Size=16, Best Val Accuracy=16.67%
+Trial 7: LR=0.000128, Batch Size=64, Best Val Accuracy=89.44%
+
+Best learning rate: 0.000145
+Best batch size: 8
+Optuna best validation accuracy: 91.94%
+C.12 grid-search best validation accuracy: 71.39%
+Difference: +20.55 percentage points
+
+Conclusion: Optuna found a better combination than grid search.

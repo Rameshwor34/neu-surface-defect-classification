@@ -1,0 +1,32 @@
+PART C.14 — LEARNING RATE SCHEDULER
+============================================================
+
+Learning rate: 0.01
+Batch size: 32
+Epochs: 15
+Scheduler: StepLR
+Step size: 5
+Gamma: 0.5
+
+Best validation accuracy: 81.11%
+Best epoch: 14
+Final validation accuracy: 77.50%
+C.12 baseline best validation accuracy: 71.39%
+
+Epoch Results
+------------------------------------------------------------
+Epoch 01: Train Loss=1.3671, Val Loss=1.5659, Train Acc=49.72%, Val Acc=54.17%, LR=0.010000
+Epoch 02: Train Loss=1.0881, Val Loss=1.5906, Train Acc=61.32%, Val Acc=42.78%, LR=0.010000
+Epoch 03: Train Loss=0.9916, Val Loss=1.2790, Train Acc=66.32%, Val Acc=51.11%, LR=0.010000
+Epoch 04: Train Loss=0.8133, Val Loss=0.9123, Train Acc=72.78%, Val Acc=59.72%, LR=0.010000
+Epoch 05: Train Loss=0.6112, Val Loss=1.4325, Train Acc=79.51%, Val Acc=58.33%, LR=0.010000
+Epoch 06: Train Loss=0.4782, Val Loss=0.7015, Train Acc=85.14%, Val Acc=71.11%, LR=0.005000
+Epoch 07: Train Loss=0.4189, Val Loss=0.6905, Train Acc=86.18%, Val Acc=67.78%, LR=0.005000
+Epoch 08: Train Loss=0.3838, Val Loss=0.7881, Train Acc=87.64%, Val Acc=65.28%, LR=0.005000
+Epoch 09: Train Loss=0.3496, Val Loss=0.6587, Train Acc=89.31%, Val Acc=72.78%, LR=0.005000
+Epoch 10: Train Loss=0.3367, Val Loss=0.6200, Train Acc=89.51%, Val Acc=70.56%, LR=0.005000
+Epoch 11: Train Loss=0.2954, Val Loss=0.6225, Train Acc=91.25%, Val Acc=72.22%, LR=0.002500
+Epoch 12: Train Loss=0.2888, Val Loss=0.5210, Train Acc=91.11%, Val Acc=79.72%, LR=0.002500
+Epoch 13: Train Loss=0.2755, Val Loss=0.5207, Train Acc=91.67%, Val Acc=80.28%, LR=0.002500
+Epoch 14: Train Loss=0.2699, Val Loss=0.4930, Train Acc=92.57%, Val Acc=81.11%, LR=0.002500
+Epoch 15: Train Loss=0.2609, Val Loss=0.5641, Train Acc=92.43%, Val Acc=77.50%, LR=0.002500

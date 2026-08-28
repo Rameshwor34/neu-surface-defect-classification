@@ -1,0 +1,5 @@
+PART 0.5 — BATCH NORMALIZATION RESULTS
+==================================================
+Without BatchNorm final validation loss: 1.5322
+With BatchNorm final validation loss: 2.1066
+Validation loss difference: -0.5744
